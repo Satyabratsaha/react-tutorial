@@ -5,8 +5,12 @@ import heroImg from './assets/hero.png'
 import './App.css'
 
 function App() {
+  //react hooks
   const [count, setCount] = useState(10)
-
+  const title = `Satya's first react app`;
+  //JavaScript
+  alert("hi");
+  //JSX 
   return (
     <>
       <section id="center">
@@ -16,7 +20,7 @@ function App() {
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
         <div>
-          <h1>Satya's first react app</h1>
+          <h1>{title}</h1>
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
